@@ -1,16 +1,48 @@
-## Hi there 👋
+# Ахмаров Даниэль
 
-<!--
-**zereywil/zereywil** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Начинающий разработчик (C/C++/C#, Kotlin, JavaScript, SQL)**  
+📧 Email: axmarov06@bk.ru  
+🐙 GitHub: [github.com/zereywil](https://github.com/zereywil)  
+🤖 Telegram: [@zereywil](https://t.me/zereywil)
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧠 О себе
+
+Студент 2 курса программирования. Увлекаюсь разработкой на языках "C"  и работой с базами данных. Постоянно учусь и расширяю стек технологий. Ищу возможности для стажировки и участия в реальных проектах.
+
+**Сейчас изучаю:** Kotlin, JavaScript, углубление в C-подобные языки
+
+---
+
+## 🛠️ Технологии
+
+| Категория | Технологии |
+|-----------|------------|
+| **Языки** | C, C++, C#, Kotlin, JavaScript, SQL |
+| **Базы данных** | SQL (проектирование, запросы) |
+| **Мобильная разработка** | Kotlin, Android Studio |
+| **Инструменты** | Git, VS Code, Visual Studio |
+
+---
+
+## 🚀 Проекты
+
+### 0. В процессе публикаций...
+
+---
+
+## 📚 Образование
+
+**Направление:** Информационные системы и программирование , 2 курс  
+**Учебное заведение:** РЭУ им. Г.В. Плеханова   
+**Год окончания:** 2027
+
+---
+
+## 🎯 Планы развития
+
+- Углубиться в Kotlin (MVVM, работа с сетью)
+- Освоить React или Vue.js
+- Научиться работать с Docker
+- Найти стажировку или первую работу
